@@ -77,6 +77,15 @@
     color: var(--text-body); text-decoration: none; transition: color 0.15s ease;
   }
   .topnav a:hover { color: var(--accent-hi); }
+  .topnav-tab {
+    font-family: var(--mono); font-size: 11px; font-weight: 500;
+    letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--text-dim); background: none; border: none; cursor: pointer;
+    padding: 4px 0; border-bottom: 2px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+  }
+  .topnav-tab:hover { color: var(--text-body); }
+  .topnav-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
   .ref-toggle {
     font-family: var(--mono); font-size: 11px; font-weight: 500;
     letter-spacing: 0.04em; text-transform: uppercase;
@@ -92,11 +101,6 @@
   @media (max-width: 620px) { .topnav a.optional { display: none; } }
 
   header { animation: fadeUp 0.6s ease 0.05s both; }
-  .eyebrow {
-    font-family: var(--mono); font-size: 11.5px; font-weight: 500;
-    letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 18px;
-  }
   header h1 {
     font-family: var(--serif); font-size: 46px; font-weight: 500;
     letter-spacing: -0.015em; line-height: 1.08; color: var(--text);
@@ -157,11 +161,13 @@
     font-family: var(--mono); display: flex; flex-wrap: wrap; align-items: center;
     gap: 8px 20px; margin: 0 0 20px; font-size: 11.5px; color: var(--text-body); letter-spacing: 0.02em;
   }
+  .legend[hidden] { display: none; }
   .legend .lg-total { font-weight: 600; color: var(--text); }
   .legend .lg-item { display: inline-flex; align-items: center; gap: 7px; }
   .legend .lg-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 3px rgba(255,255,255,0.03); }
 
   .map-layout { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; animation: fadeUp 0.6s ease 0.14s both; }
+  .map-layout[hidden] { display: none; }
   .map-card {
     border: 1px solid var(--border); border-radius: 18px;
     background: radial-gradient(560px 320px at 30% 0%, rgba(60,138,82,0.06), transparent 62%), var(--bg-elev);
@@ -219,12 +225,12 @@
   .card .framework { font-family: var(--sans); font-size: 12.5px; font-weight: 600; color: var(--text); margin-bottom: 12px; line-height: 1.5; }
   .card .detail { font-family: var(--serif); font-size: 16px; color: var(--text-body); margin-bottom: 14px; line-height: 1.6; }
   .card .effective { font-family: var(--mono); font-size: 10.5px; color: var(--text-dim); margin-bottom: 4px; line-height: 1.5; }
-  .card-footer { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--border); padding-top: 12px; margin-top: 14px; gap: 12px; }
+  .card-footer { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--border); padding-top: 12px; margin-top: 14px; gap: 12px; animation: fadeUp 0.4s ease 0.15s both; }
   .card .src { font-family: var(--mono); font-size: 10.5px; color: var(--text-dim); line-height: 1.5; }
   .card .src a { color: var(--accent); text-decoration: none; font-weight: 500; }
   .card .src a:hover { color: var(--accent-hi); }
   /* quick-read block */
-  .card-summary { font-family: var(--sans); font-size: 14.5px; color: var(--text); line-height: 1.55; margin: 2px 0 16px; }
+  .card-summary { font-family: var(--sans); font-size: 14.5px; color: var(--text); line-height: 1.55; margin: 2px 0 16px; animation: fadeUp 0.35s ease 0.05s both; }
   /* statutory definition */
   .federal .plain-gloss { font-style: italic; color: var(--text); }
   .statute-def { font-family: var(--serif); font-size: 13.5px; color: var(--text-body); line-height: 1.5; margin: 8px 0 10px; }
@@ -233,7 +239,7 @@
   .statute-def .i2 { padding-left: 40px; }
   .statute-def strong { color: var(--text); }
   .statute-def .def-more { color: var(--text-dim); font-style: italic; }
-  .quick-facts { display: grid; gap: 12px; margin: 2px 0 4px; }
+  .quick-facts { display: grid; gap: 12px; margin: 2px 0 4px; animation: fadeUp 0.4s ease 0.1s both; }
   .qf-block { }
   .qf-label { font-family: var(--mono); font-size: 9.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.09em; color: var(--text-dim); margin-bottom: 4px; }
   .qf-value { font-family: var(--sans); font-size: 12.5px; color: var(--text-body); line-height: 1.5; }
@@ -297,9 +303,6 @@
   .update-link:hover { color: var(--accent-hi); text-decoration: underline; }
   @media (max-width: 560px) { .update-item { grid-template-columns: 1fr; gap: 7px; } .update-date { padding-top: 0; } }
 
-  .view-toggle { display: inline-flex; gap: 2px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 10px; padding: 3px; margin: 0 0 14px; }
-  .view-toggle button { font-family: var(--sans); font-size: 12.5px; font-weight: 600; color: var(--text-dim); background: transparent; border: 0; border-radius: 7px; padding: 7px 18px; cursor: pointer; letter-spacing: 0.02em; }
-  .view-toggle button.active { background: var(--accent); color: #2a1206; }
 
   .table-view { border: 1px solid var(--border); border-radius: 14px; overflow: auto; background: var(--bg-elev); box-shadow: var(--shadow-md); margin-bottom: 8px; }
   table.data-table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 13px; min-width: 760px; }
@@ -365,12 +368,13 @@
       <span class="brand-name">State Stablecoin Atlas</span>
     </a>
     <nav class="topnav">
+      <button class="topnav-tab active" data-view="map" id="tab-map">Map</button>
+      <button class="topnav-tab" data-view="table" id="tab-table">Table</button>
       <button id="ref-toggle" class="ref-toggle" aria-expanded="false" aria-controls="reference">Framework &amp; definitions <span class="arr">&#9662;</span></button>
     </nav>
   </div>
 
   <header id="top">
-    <div class="eyebrow">State Regulation &middot; Live Tracker</div>
     <h1>Where every U.S. state stands on stablecoins.</h1>
     <p class="sub">A working map of how state money-transmission and digital-asset licensing regimes interact with the federal GENIUS Act framework, tracked jurisdiction by jurisdiction and linked to primary sources.</p>
 
@@ -392,11 +396,6 @@
   </div>
 
   <div class="legend" id="legend"></div>
-
-  <div class="view-toggle" id="view-toggle" role="tablist">
-    <button data-view="map" class="active" role="tab" aria-selected="true">Map</button>
-    <button data-view="table" role="tab" aria-selected="false">Table</button>
-  </div>
 
   <div class="map-layout">
     <div class="map-card">
@@ -866,7 +865,7 @@ filterBtns.forEach(btn => {
 searchInput.addEventListener('input', () => { paintMap(); renderChips(); if (currentView === 'table') renderTable(); });
 window.addEventListener('hashchange', applyHash);
 
-document.querySelectorAll('#view-toggle button').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
+document.querySelectorAll('.topnav-tab').forEach(b => b.addEventListener('click', () => setView(b.dataset.view)));
 document.querySelectorAll('.dl-csv-btn').forEach(b => b.addEventListener('click', downloadCsv));
 
 const notifyForm = document.getElementById('notify-form');
@@ -908,15 +907,15 @@ const escHtml = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': 
 
 function setView(v) {
   currentView = v;
-  document.querySelectorAll('#view-toggle button').forEach(b => {
-    const on = b.dataset.view === v;
-    b.classList.toggle('active', on);
-    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  document.querySelectorAll('.topnav-tab').forEach(b => {
+    b.classList.toggle('active', b.dataset.view === v);
   });
   const mapLayout = document.querySelector('.map-layout');
   const tableView = document.getElementById('table-view');
   if (mapLayout) mapLayout.hidden = (v !== 'map');
   if (chipsEl) chipsEl.style.display = (v === 'map') ? '' : 'none';
+  const legend = document.getElementById('legend');
+  if (legend) legend.hidden = (v !== 'map');
   if (tableView) tableView.hidden = (v !== 'table');
   if (v === 'table') renderTable();
 }
@@ -1016,15 +1015,16 @@ async function loadData() {
 }
 
 function initScrollReveal() {
-  document.querySelectorAll('.updates, .reach').forEach((el, i) => {
+  const targets = document.querySelectorAll('.controls, .map-card, #detail, .updates, .reach');
+  targets.forEach((el, i) => {
     el.classList.add('on-scroll');
-    el.style.transitionDuration = (600 + i * 80) + 'ms';
+    el.style.transitionDuration = (500 + i * 60) + 'ms';
   });
   const obs = new IntersectionObserver(entries => {
     entries.forEach(e => {
       if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.08 });
   document.querySelectorAll('.on-scroll').forEach(el => obs.observe(el));
 }
 
