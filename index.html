@@ -105,20 +105,13 @@
   @media (max-width: 700px) { header h1 { font-size: 32px; } }
   header p.sub { font-size: 16.5px; color: var(--text-body); max-width: 680px; line-height: 1.62; }
 
-  .stats {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
-    margin: 34px 0 8px;
+  .at-a-glance {
+    font-family: var(--sans); font-size: 15px; color: var(--text-body);
+    margin: 30px 0 4px; line-height: 1.7; max-width: 640px;
   }
-  @media (max-width: 700px) { .stats { grid-template-columns: repeat(2, 1fr); } }
-  .stat {
-    border: 1px solid var(--border); border-radius: 14px;
-    background: var(--bg-elev); padding: 18px 18px 15px;
-    transition: transform 0.2s cubic-bezier(0.22,0.68,0.31,1.04), box-shadow 0.2s ease;
-  }
-  .stat:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
-  .stat-num { font-family: var(--serif); font-size: 34px; font-weight: 600; color: var(--text); line-height: 1; letter-spacing: -0.02em; }
-  .stat-num .u { font-size: 18px; color: var(--accent); margin-left: 2px; }
-  .stat-label { font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-dim); margin-top: 9px; line-height: 1.4; }
+  .at-a-glance strong { color: var(--text); font-weight: 600; }
+  .at-a-glance .n { font-family: var(--serif); font-weight: 600; color: var(--text); font-size: 17px; }
+  .at-a-glance .dot-inline { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin: 0 5px 0 2px; vertical-align: middle; }
 
   .meta-line { font-family: var(--mono); font-size: 11px; color: var(--text-dim); margin-top: 20px; letter-spacing: 0.02em; }
   .meta-line a { color: var(--text-body); text-decoration: none; }
@@ -354,6 +347,9 @@
   .ref-download .dl-btn { border-color: var(--border-hi); color: var(--text-body); }
   .ref-download .dl-btn:hover { border-color: var(--accent); color: var(--text); }
 
+  .on-scroll { opacity: 0; transform: translateY(28px); transition-property: opacity, transform; transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1); }
+  .on-scroll.in { opacity: 1; transform: translateY(0); }
+
   @keyframes selectedPulse {
     0%, 100% { filter: drop-shadow(0 2px 8px rgba(0,0,0,0.6)) brightness(1.08); }
     50% { filter: drop-shadow(0 3px 14px rgba(0,0,0,0.75)) brightness(1.14); }
@@ -380,7 +376,7 @@
     <h1>Where every U.S. state stands on stablecoins.</h1>
     <p class="sub">A working map of how state money-transmission and digital-asset licensing regimes interact with the federal GENIUS Act framework, tracked jurisdiction by jurisdiction and linked to primary sources.</p>
 
-    <div class="stats" id="stats"></div>
+    <div class="at-a-glance" id="at-a-glance"></div>
 
     <div class="meta-line">Built and maintained by Madumita Mira Balaji &middot; <span id="last-updated">Last updated 2026</span></div>
     <div class="disclaimer">This is an independent research project for informational purposes only and does not constitute legal advice. Always verify current requirements with the relevant state regulator or counsel before relying on this information. Sources are linked on each entry.</div>
@@ -789,18 +785,17 @@ function renderLegend() {
 }
 
 function renderStats() {
-  const el = document.getElementById('stats');
+  const el = document.getElementById('at-a-glance');
   if (!el || !states.length) return;
   const c = {};
   states.forEach(s => { c[s.status] = (c[s.status] || 0) + 1; });
-  const tiles = [
-    [states.length, 'Jurisdictions tracked'],
-    [c.live || 0, 'Live licensing regimes'],
-    [c.guidance || 0, 'Guidance-based'],
-    [c.excluded || 0, 'VC-excluded / no regime']
-  ];
-  el.innerHTML = tiles.map(([n, l]) => `<div class="stat"><div class="stat-num" data-target="${n}">0</div><div class="stat-label">${l}</div></div>`).join('');
-  countUpAll();
+  const dot = (color) => `<span class="dot-inline" style="background:${getCss(color)}"></span>`;
+  el.innerHTML =
+    `<span class="n">${states.length}</span> jurisdictions tracked so far: ` +
+    `${dot('--c-live')}<span class="n">${c.live || 0}</span> with live licensing regimes, ` +
+    `${dot('--c-pending')}<span class="n">${c.pending || 0}</span> pending, ` +
+    `${dot('--c-guidance')}<span class="n">${c.guidance || 0}</span> guidance-based, and ` +
+    `${dot('--c-excluded')}<span class="n">${c.excluded || 0}</span> excluded or unsettled.`;
 }
 
 function selectState(slug, fromHash) {
@@ -1015,21 +1010,20 @@ async function loadData() {
   }
 }
 
-function countUpAll() {
-  document.querySelectorAll('.stat-num[data-target]').forEach(el => {
-    const target = parseInt(el.dataset.target, 10);
-    if (isNaN(target)) return;
-    const dur = 900, start = performance.now();
-    (function tick(now) {
-      const t = Math.min((now - start) / dur, 1);
-      el.textContent = Math.round((1 - Math.pow(1 - t, 3)) * target);
-      if (t < 1) requestAnimationFrame(tick);
-    })(performance.now());
+function initScrollReveal() {
+  document.querySelectorAll('.updates, .reach, .framework-section').forEach((el, i) => {
+    el.classList.add('on-scroll');
+    el.style.transitionDuration = (600 + i * 80) + 'ms';
   });
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.on-scroll').forEach(el => obs.observe(el));
 }
 
-
-(async () => { await loadMap(); await loadData(); renderUpdates(); setInterval(loadData, 5 * 60 * 1000); })();
+(async () => { await loadMap(); await loadData(); renderUpdates(); initScrollReveal(); setInterval(loadData, 5 * 60 * 1000); })();
 </script>
 
 </body>
