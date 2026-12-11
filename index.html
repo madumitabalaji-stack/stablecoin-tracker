@@ -161,8 +161,7 @@
   .legend .lg-item { display: inline-flex; align-items: center; gap: 7px; }
   .legend .lg-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 3px rgba(255,255,255,0.03); }
 
-  .map-layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; align-items: start; animation: fadeUp 0.6s ease 0.14s both; }
-  @media (max-width: 860px) { .map-layout { grid-template-columns: 1fr; } }
+  .map-layout { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; animation: fadeUp 0.6s ease 0.14s both; }
   .map-card {
     border: 1px solid var(--border); border-radius: 18px;
     background: radial-gradient(560px 320px at 30% 0%, rgba(60,138,82,0.06), transparent 62%), var(--bg-elev);
@@ -207,7 +206,6 @@
   .chip.selected { border-color: var(--accent); color: var(--text); background: var(--accent-dim); }
   .chip.dimmed { opacity: 0.32; }
 
-  @media (min-width: 861px) { #detail { position: sticky; top: 20px; } }
   .card { border: 1px solid var(--border-hi); border-radius: 18px; background: var(--bg-elev); padding: 26px; box-shadow: var(--shadow-lg); position: relative; animation: fadeUp 0.35s ease both; }
   .card-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; padding-right: 28px; gap: 10px; }
   .card h3 { font-family: var(--serif); font-size: 25px; font-weight: 600; letter-spacing: -0.01em; color: var(--text); }
@@ -395,6 +393,11 @@
 
   <div class="legend" id="legend"></div>
 
+  <div class="view-toggle" id="view-toggle" role="tablist">
+    <button data-view="map" class="active" role="tab" aria-selected="true">Map</button>
+    <button data-view="table" role="tab" aria-selected="false">Table</button>
+  </div>
+
   <div class="map-layout">
     <div class="map-card">
       <div id="map-holder" aria-live="polite"></div>
@@ -406,6 +409,8 @@
   </div>
 
   <div class="chip-row" id="chips"></div>
+
+  <div id="table-view" hidden></div>
 
   <section class="updates" id="updates">
     <div class="updates-head">
@@ -1011,7 +1016,7 @@ async function loadData() {
 }
 
 function initScrollReveal() {
-  document.querySelectorAll('.updates, .reach, .framework-section').forEach((el, i) => {
+  document.querySelectorAll('.updates, .reach').forEach((el, i) => {
     el.classList.add('on-scroll');
     el.style.transitionDuration = (600 + i * 80) + 'ms';
   });
