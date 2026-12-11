@@ -2,6 +2,41 @@
   "note": "Substantive updates to the Atlas, most recent first. Each entry records a real verification or reclassification against primary sources.",
   "updates": [
     {
+      "date": "2026-12-10",
+      "scope": "All 51 jurisdictions",
+      "slug": "",
+      "title": "2026-12-10 full primary-source re-verification",
+      "detail": "Re-verified all 51 jurisdictions against primary government sources. Updated New Hampshire (RSA 399-G rewrite), Minnesota (2026 Ch. 65 kiosk ban), Alabama (stablecoin issuer license and kiosk fraud act), Maine (sourceUrl fix), Kansas (new MTMA replacing repealed K.S.A. 9-508), and Connecticut (confirmed PA 25-66). Fixed internal contradictions in New Jersey, Nebraska, West Virginia, Minnesota, North Dakota, and Rhode Island entries."
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "Kansas",
+      "slug": "kansas",
+      "title": "Updated to new Kansas Money Transmission Act (HB 2560)",
+      "detail": "The former Kansas Money Transmitter Act (K.S.A. 9-508 et seq.) was repealed effective January 1, 2025 by L. 2024, ch. 64. Replaced by the Kansas Money Transmission Act (HB 2560, effective July 1, 2024). The new act does not include express virtual currency provisions; OSBC Guidance MT 2014-01 still governs crypto treatment."
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "Alabama",
+      "slug": "alabama",
+      "title": "Added two new 2026 laws: stablecoin issuer license and kiosk fraud prevention",
+      "detail": "Alabama enacted the Financial Innovation and Market Expansion Act (HB 259, Title 8, Ch. 7B), creating a state stablecoin issuer license, and the Cryptocurrency Kiosk Fraud Prevention Act (8-7A-28), adding consumer protections for crypto kiosk transactions."
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "Minnesota",
+      "slug": "minnesota",
+      "title": "Added 2026 Ch. 65 virtual-currency kiosk prohibition",
+      "detail": "In 2026, Ch. 65 (SF 3868) prohibited virtual-currency kiosks effective August 1, 2026 (53B.751). Existing operators must remove kiosks by December 31, 2026 and pay out customer balances."
+    },
+    {
+      "date": "2026-12-10",
+      "scope": "New Hampshire",
+      "slug": "new-hampshire",
+      "title": "Updated for 2024 RSA 399-G complete rewrite",
+      "detail": "RSA 399-G was completely rewritten by 2024, 368:1 (effective October 22, 2024) and amended by 2026, 294. The rewrite preserved the CVC exemption at 399-G:3, VII."
+    },
+    {
       "date": "2026-10-27",
       "scope": "All 51 jurisdictions",
       "slug": "",
