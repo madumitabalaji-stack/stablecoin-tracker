@@ -303,7 +303,7 @@
       "framework": "Rhode Island Currency Transmissions law (R.I. Gen. Laws ch. 19-14.3), administered by the Department of Business Regulation; its currency-transmitter licensing applies to virtual currency. HB 7282 (2024) added Money Transmission Modernization Act net-worth and permissible-investment provisions.",
       "regulator": "Rhode Island Department of Business Regulation",
       "detail": "Rhode Island regulates currency transmission under its Currency Transmissions law (R.I. Gen. Laws ch. 19-14.3), administered by the Department of Business Regulation, and its currency-transmitter licensing applies to virtual-currency services. HB 7282 (2024) amended the statute to add Money Transmission Modernization Act provisions, including minimum tangible net worth and permissible-investment requirements, extending consumer protections to currency (including cryptocurrency) transmitters. A person engaged in currency transmission, including transmitting virtual currency, for Rhode Island customers must be licensed.",
-      "effective": "Currency Transmissions law (R.I. Gen. Laws Ch. 19-14) in force; applies to virtual currency; MTMA provisions added by H.B. 7282 (2024)",
+      "effective": "Currency Transmissions law (R.I. Gen. Laws ch. 19-14.3) in force; applies to virtual currency; MTMA provisions added by H.B. 7282 (2024)",
       "lastVerified": "2026-12-10",
       "sourceText": "Rhode Island Currency Transmissions law, R.I. Gen. Laws ch. 19-14.3 (Department of Business Regulation); currency-transmitter licensing applies to virtual currency, with net-worth and permissible-investment provisions added by HB 7282 (2024).",
       "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE19/19-14.3/INDEX.htm",
@@ -329,7 +329,7 @@
       "summary": "New Jersey\u2019s virtual-currency treatment is unsettled: there is no enacted virtual-currency statute, and the proposed Digital Asset and Blockchain Technology Act remains pending. Issuing a payment stablecoin is separately governed by the federal GENIUS Act.",
       "keyPoints": [
         "New Jersey has no enacted virtual-currency licensing statute; money transmission is licensed under the Money Transmitters Act (N.J.S.A. 17:15C-1 et seq.), and the Department of Banking and Insurance has historically treated some crypto firms as money transmitters.",
-        "The dedicated Digital Asset and Blockchain Technology Act (A3454) remains pending and is not law; treatment of pure virtual-currency activity is unsettled.",
+        "The dedicated Digital Asset and Blockchain Technology Act (A2249 / S1304) remains pending and is not law; treatment of pure virtual-currency activity is unsettled.",
         "Federal FinCEN money-services-business registration and a Bank Secrecy Act / AML program still apply to virtual-currency businesses regardless of state licensing.",
         "To issue a payment stablecoin, be a permitted payment stablecoin issuer under the federal GENIUS Act (federally regulated, or a state-qualified issuer), separate from state money-transmission licensing."
       ]
@@ -535,11 +535,11 @@
       "framework": "Minnesota Money Transmission Modernization Act (Minn. Stat. ch. 53B), enacted 2023 (SF 2744) and expanded 2024 (SF 4097). Minnesota adopted the model act's virtual-currency provisions (Minn. Stat. \u00a7\u00a7 53B.69 to 53B.75), so virtual-currency business activity is licensed. In 2026, Ch. 65 (SF 3868) prohibited virtual-currency kiosks effective August 1, 2026 (\u00a7 53B.751).",
       "regulator": "Minnesota Department of Commerce",
       "detail": "Minnesota adopted the Money Transmission Modernization Act in 2023 (Session Laws 2023, ch. 57, SF 2744, signed May 24, 2023), codified at Minn. Stat. ch. 53B, and is one of only three states (with Maine and North Dakota) to also adopt the model act's virtual-currency business-activity provisions (Minn. Stat. \u00a7\u00a7 53B.69 to 53B.75). Persons engaged in virtual-currency business activity for Minnesota residents must be licensed by the Department of Commerce, and major exchanges hold Minnesota licenses. Session Laws 2024, ch. 114 (SF 4097), effective August 1, 2024, added requirements for virtual-currency kiosks. In 2026, Minnesota went further: Session Laws 2026, ch. 65 (SF 3868, signed May 5, 2026) prohibited the installation, operation, maintenance, or making available of virtual-currency kiosks in Minnesota, effective August 1, 2026 (\u00a7 53B.751). Operators must remove kiosks from public-accessible locations by December 31, 2026, and operators transacting only through kiosks must pay out customer balances by that date in US dollars or to a customer-designated wallet (recorded on the blockchain). The 2026 act also repealed \u00a7 53B.69, subds. 3b and 3c, and \u00a7 53B.75, subds. 1 through 5 (paragraph (a) effective August 1, 2026; paragraph (b) effective January 17, 2027). The Department of Commerce administers the Act.",
-      "effective": "Under existing Money Transmission Act (no separate VC statute confirmed)",
+      "effective": "Money Transmission Act with virtual-currency provisions (\u00a7\u00a7 53B.69 to 53B.75) in force since Aug. 1, 2023; 2026 Ch. 65 kiosk ban effective Aug. 1, 2026",
       "lastVerified": "2026-12-10",
       "sourceText": "Minnesota Money Transmission Modernization Act, Minn. Stat. ch. 53B (SF 2744, 2023; SF 4097, 2024; SF 3868/Ch. 65, 2026); Minnesota adopted the virtual-currency business-activity provisions (\u00a7\u00a7 53B.69 to 53B.75) and in 2026 prohibited virtual-currency kiosks (\u00a7 53B.751).",
       "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/53B",
-      "mtma": "One of only two states to adopt the MTMA\u2019s optional virtual-currency provisions (Title XIII), which expressly bring virtual-currency business under money-transmitter licensing (eff. Aug. 1, 2023)",
+      "mtma": "One of only three states (with Maine and North Dakota) to adopt the MTMA's optional virtual-currency provisions (Title XIII), which expressly bring virtual-currency business under money-transmitter licensing (eff. Aug. 1, 2023)",
       "summary": "Minnesota licenses virtual-currency business activity under its Money Transmission Modernization Act, one of only three states to adopt the model act\u2019s virtual-currency provisions. Issuing a payment stablecoin is separately governed by the federal GENIUS Act.",
       "keyPoints": [
         "Obtain a Minnesota license from the Department of Commerce before engaging in virtual-currency business activity for Minnesota residents (Minn. Stat. ch. 53B, \u00a7\u00a7 53B.69 to 53B.75).",
@@ -829,7 +829,7 @@
       "lastVerified": "2026-12-10",
       "sourceText": "N.D.C.C. ch. 13-09.1 (Money Transmission Modernization Act, SB 2119, 2023); ND Department of Financial Institutions",
       "sourceUrl": "https://www.nd.gov/dfi/news/north-dakota-enacts-money-transmission-modernization-act",
-      "mtma": "One of only two states to adopt the MTMA\u2019s optional virtual-currency provisions (Title XIII), which expressly bring virtual-currency business under money-transmitter licensing (SB 2119, eff. Aug. 1, 2023)",
+      "mtma": "One of only three states (with Maine and Minnesota) to adopt the MTMA's optional virtual-currency provisions (Title XIII), which expressly bring virtual-currency business under money-transmitter licensing (SB 2119, eff. Aug. 1, 2023)",
       "summary": "North Dakota licenses virtual-currency business activity under its Money Transmission Modernization Act, one of only three states to adopt the model act\u2019s virtual-currency provisions. Issuing a payment stablecoin is separately governed by the federal GENIUS Act.",
       "keyPoints": [
         "Obtain a North Dakota license from the Department of Financial Institutions before engaging in virtual-currency business activity for North Dakota residents (Money Transmission Modernization Act, N.D.C.C. ch. 13-09.1, SB 2119 (2023)).",
@@ -852,7 +852,7 @@
       "summary": "Nebraska\u2019s money-transmission law covers virtual currency, and its Financial Innovation Act authorizes state-chartered digital-asset depository institutions. Issuing a payment stablecoin is separately governed by the federal GENIUS Act.",
       "keyPoints": [
         "Obtain a Nebraska money-transmitter license from the Department of Banking and Finance before transmitting virtual currency for Nebraska customers (Neb. Rev. Stat. \u00a7 8-2715).",
-        "State-chartered digital-asset depository institutions under the Nebraska Financial Innovation Act are separately chartered and exempt from money-transmitter licensing (\u00a7 8-2724).",
+        "State-chartered digital-asset depository institutions under the Nebraska Financial Innovation Act are separately chartered and exempt from money-transmitter licensing (\u00a7\u00a7 8-3001 to 8-3031).",
         "To issue a payment stablecoin, be a permitted payment stablecoin issuer under the federal GENIUS Act (federally regulated, or a state-qualified issuer), separate from state money-transmission licensing."
       ]
     },
@@ -943,7 +943,7 @@
       "framework": "West Virginia Money Transmission Modernization Act (W. Va. Code \u00a7 32A-2-1 et seq., as amended by HB 5353 (2026)). \u201cMoney transmission\u201d expressly reaches virtual currency (control of virtual currency, virtual-currency kiosks, digital wallets, and exchange).",
       "regulator": "West Virginia Division of Financial Institutions",
       "detail": "West Virginia\u2019s money transmission statute, W. Va. Code \u00a7 32A-2 (the Money Transmission Modernization Act), expressly reaches virtual currency. Section 32A-2-1 defines \u201ccontrol of virtual currency,\u201d \u201cdigital wallet,\u201d and \u201cexchange\u201d (which includes virtual currency), and the definition of \u201cmoney transmission\u201d includes \u201cengaging in the business of owning or operating a virtual currency kiosk.\u201d HB 5353 (2026) amended \u00a7 32A-2-1 and related sections to modernize licensing and bring virtual-currency activity, including kiosks, within money-transmission licensure. (The tracker\u2019s prior citation to HB 2585 (2019) was incorrect; HB 2585 was a 2017 money-laundering measure.) The Division of Financial Institutions administers the Act.",
-      "effective": "Money-transmission definition amended to reach virtual currency by HB 2585 (2019); licensing administered by the Division of Financial Institutions",
+      "effective": "Money-transmission definition amended to reach virtual currency by HB 5353 (2026); licensing administered by the Division of Financial Institutions",
       "lastVerified": "2026-12-10",
       "sourceText": "W. Va. Code \u00a7 32A-2-1 defines \u201ccontrol of virtual currency\u201d and includes \u201cengaging in the business of owning or operating a virtual currency kiosk\u201d within money transmission (Money Transmission Modernization Act, as amended by HB 5353 (2026)).",
       "sourceUrl": "https://code.wvlegislature.gov/32A-2-1/",
